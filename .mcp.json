@@ -1,8 +1,16 @@
 {
   "mcpServers": {
     "groupme": {
-      "command": "uvx",
-      "args": ["groupme-mcp-server==0.5.0"],
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--no-project",
+        "--with",
+        "groupme-mcp-server==0.5.0",
+        "python",
+        "scripts/groupme_mcp.py"
+      ],
       "env": {
         "GROUPME_ACCESS_TOKEN": "proxy-injected-placeholder"
       }
