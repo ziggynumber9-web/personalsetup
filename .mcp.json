@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "groupme": {
+      "command": "uvx",
+      "args": ["groupme-mcp-server==0.5.0"],
+      "env": {
+        "GROUPME_ACCESS_TOKEN": "proxy-injected-placeholder"
+      }
+    }
+  }
+}
