@@ -4,14 +4,15 @@
 
 ## Basics
 - **Name:** Isaac Ziegler ("Ziggy" to friends and teammates)
-- **Lives in:** Ozaukee County, Wisconsin (Mequon / Thiensville / Grafton / Cedarburg area). Central Time.
-  - ⚠️ The primary Google Calendar is set to **Pacific Time** (America/Los_Angeles). Event times may be off by 2 hours unless that's intentional.
-- **Roots:** Idaho (208 number; GFinny Baseball is in Coeur d'Alene). Played baseball and attended Allan Hancock College in Santa Maria, CA (2024–25).
+- **Home:** Post Falls, Idaho (Pacific Time). Family is here, near GFinny Baseball in Coeur d'Alene.
+- **School:** Concordia University Wisconsin, Mequon, WI (Central Time). Lives in the Ozaukee County area (Mequon / Thiensville / Grafton / Cedarburg) during the semester.
+- **Splits time between the two.** Home in Idaho on breaks (currently on winter break), Wisconsin during the semester. **Use whichever time zone the calendar is set to.** Isaac switches it to match where he is. When he's traveling (e.g., Spain), confirm the time zone before scheduling.
+- **Background:** Played baseball and attended Allan Hancock College in Santa Maria, CA (2024–25).
 - **Birthday:** July 24
-- **Recording-consent rule:** Wisconsin is a one-party-consent state. Recording a conversation you're part of is legal, but use judgment in private settings.
+- **Recording-consent rules:** Idaho and Wisconsin are both one-party-consent states. Recording a conversation you're part of is legal, but use judgment in private settings. Spain has different rules on recording and sharing, so review them before the May trip.
 
 ## Daily rhythm (from the calendar)
-- Very early riser. Blocks start around 6 AM CT: devotional, then business-building work before class.
+- Very early riser. During the semester, blocks start around 6 AM CT: devotional, then business-building work before class.
 - Weekdays: classes and labs, then side gigs (DoorDash, Amazon Flex early-morning blocks)
 - Regular faith activities: chapel, Bible study (including one with Connor Krauseneck), Sunday church at Cornerstone Church (Grafton), youth group at First Immanuel Lutheran (Cedarburg), Haven sound check (tech/sound volunteer)
 - Regular calls with Mom and Dad, plus a family Zoom
