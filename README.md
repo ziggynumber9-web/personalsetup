@@ -45,6 +45,39 @@ Duet doesn't take a live audio stream. It learns about your life from three plac
 ## Contingency: if the Omi MCP server won't connect directly
 claude.ai custom connectors connect from Anthropic's cloud and prefer OAuth. If Omi's hosted MCP server only accepts a raw API key, a small bridge is needed: a hosted MCP server that holds the Omi key as a secret and exposes `search_memories`, `get_conversations` and `get_action_items` to Claude. Build that only if the direct route fails. The Omi docs couldn't be reached from this setup session, so this point is unverified.
 
+## Optional connector: eBay (free)
+eBay's official MCP server ([eBay/npm-public-api-mcp](https://github.com/eBay/npm-public-api-mcp)) lets Claude search live eBay listings and look up item details and prices. It's **read-only**: it can't buy, bid or message anyone. It's free to use; you only need a free eBay Developer account.
+
+**Where it works:** it runs on your own computer through `npx`, so add it to **Claude Desktop** (or Claude Code). It can't be added as a claude.ai custom connector, so Duet's background check-ins won't see it unless it's hosted somewhere later.
+
+**Setup**
+- [ ] **Install Node.js 22 or newer** from nodejs.org. Check with `node --version`.
+- [ ] **Create a free eBay Developer account** at developer.ebay.com.
+- [ ] **Create a Production keyset** at developer.ebay.com/my/keys and copy the **Client ID** and **Client Secret**. Treat them like passwords. Never paste them into a chat or commit them.
+- [ ] **Add the server to Claude Desktop.** Open Claude Desktop → Settings → Developer → Edit Config. That opens `claude_desktop_config.json` (macOS: `~/Library/Application Support/Claude/`, Windows: `%APPDATA%\Claude\`). Add this, using your own ID and secret:
+  ```json
+  {
+    "mcpServers": {
+      "ebay-api": {
+        "command": "npx",
+        "args": ["-y", "@ebay/npm-public-api-mcp"],
+        "env": {
+          "EBAY_CLIENT_ID": "your_client_id",
+          "EBAY_CLIENT_SECRET": "your_client_secret",
+          "EBAY_TOKEN_TYPE": "application",
+          "EBAY_API_ENV": "production"
+        }
+      }
+    }
+  }
+  ```
+  If the file already has an `mcpServers` block, add `"ebay-api": {…}` inside it instead of adding a second block.
+- [ ] **Restart Claude Desktop** and test: *"Search eBay for used pitching L-screens and show the 5 cheapest."*
+
+**Optional: your own eBay orders.** "Application" mode only sees public listings. To let Claude read your own purchases (e.g. order tracking), switch to `"EBAY_TOKEN_TYPE": "user"` and add `"EBAY_REFRESH_TOKEN"`, which you get through eBay's OAuth flow (developer.ebay.com/api-docs/static/oauth-auth-code-grant-request.html). Skip this unless you need it; Gmail already gets eBay's shipping emails.
+
+**Decided against:** Apify's Facebook Marketplace scraper, because it costs money per run.
+
 ## Known limits
 - Duet checks connected accounts **every few hours**, so it isn't real-time.
 - Background work counts against your Claude plan's usage limits.
