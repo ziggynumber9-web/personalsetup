@@ -49,3 +49,6 @@ claude.ai custom connectors connect from Anthropic's cloud and prefer OAuth. If 
 - Background work counts against your Claude plan's usage limits.
 - Duet isn't available in the EEA, UK or Switzerland, and works best on work tasks. Personal errands are weaker.
 - **Recording consent:** some US states require every party's consent to record a conversation. Know your state's rule and mute Omi when needed.
+
+## Grok → Claude bridge
+To let Grok delegate tasks to Claude and send it updates, see [`grok-bridge/`](grok-bridge/README.md). It's a small MCP connector that you add to Grok, which starts a Claude Code routine with your connectors. Setup takes about 15 minutes: create the routine, deploy to Vercel, then add the connector in Grok.
