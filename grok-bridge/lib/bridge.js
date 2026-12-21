@@ -78,6 +78,9 @@ export function buildPayload(kind, args, now = new Date()) {
 }
 
 async function fireRoutine(text, env, fetchImpl) {
+  if (!env.CLAUDE_ROUTINE_ID || !env.CLAUDE_ROUTINE_TOKEN) {
+    throw new Error("the bridge has no Claude routine configured yet (CLAUDE_ROUTINE_ID / CLAUDE_ROUTINE_TOKEN).");
+  }
   const res = await fetchImpl(
     `https://api.anthropic.com/v1/claude_code/routines/${encodeURIComponent(env.CLAUDE_ROUTINE_ID)}/fire`,
     {

@@ -55,6 +55,12 @@ test("update_claude and errors", async () => {
   assert.equal(unknown.error.code, -32602);
 });
 
+test("tool call without routine config returns a clear error", async () => {
+  const r = await handleMessage({ jsonrpc: "2.0", id: 9, method: "tools/call",
+    params: { name: "update_claude", arguments: { update: "x" } } }, { BRIDGE_SECRET: env.BRIDGE_SECRET }, fakeFetch());
+  assert.equal(r.result.isError, true); assert.match(r.result.content[0].text, /no Claude routine configured/);
+});
+
 test("payload truncates long text", () => {
   const p = buildPayload("update", { update: "a".repeat(30000) });
   assert.ok(p.length < 20200 && p.endsWith("[truncated]"));

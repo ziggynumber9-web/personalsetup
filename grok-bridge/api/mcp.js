@@ -10,9 +10,6 @@ function secretOk(given, expected) {
 
 export default async function handler(req, res) {
   const env = process.env;
-  if (!env.CLAUDE_ROUTINE_ID || !env.CLAUDE_ROUTINE_TOKEN) {
-    return res.status(500).json({ error: "Bridge is not configured (missing routine env vars)." });
-  }
   if (!secretOk(req.query?.key, env.BRIDGE_SECRET)) {
     return res.status(404).json({ error: "Not found" });
   }

@@ -31,6 +31,8 @@ Results → "Grok ↔ Claude log" Google Doc (Grok can read it) + Gmail drafts +
    Don't paste the token into any chat, including this one.
 
 ### 2. Deploy the bridge to Vercel
+> **Already done (2026-12-21):** project `grok-claude-bridge` in the *Z Designs* team, production URL `https://grok-claude-bridge-five.vercel.app`. `BRIDGE_SECRET` is set. Vercel login protection covers preview deployments only, so Grok can reach production. You only need to add `CLAUDE_ROUTINE_ID` and `CLAUDE_ROUTINE_TOKEN` (Project → Settings → Environment Variables), then **Redeploy**.
+
 1. In Vercel, choose **Add New → Project** and import this GitHub repo. Set **Root Directory** to `grok-bridge`. No build settings are needed.
 2. Add these **Environment Variables** (Production):
    | Name | Value |
