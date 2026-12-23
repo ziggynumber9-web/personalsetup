@@ -38,7 +38,8 @@ Duet doesn't take a live audio stream. It learns about your life from three plac
 - [ ] **Turn the connector on for Duet.** In Duet, make sure Omi, Gmail, Google Calendar and Drive are enabled.
 - [ ] **Paste the standing instructions.** Put `duet-instructions.md` into Claude's personal preferences / memory.
 - [x] **Duet Ledger sheet created** (2026-12-21) in Google Drive, with the People tab seeded from `life-profile.md`. See `duet-instructions.md`.
-- [ ] **Fill in the baseline profile.** Complete `life-profile.md` and give it to Claude ("remember this").
+- [x] **Baseline profile filled in** (`life-profile.md`, updated 2026-12-23) and copied to the **Duet Life Profile** Google Doc (https://docs.google.com/document/d/1YachLDllieVcS82eaHDRWaiLEigVCkNwUolCno33bs0/edit), which Duet reads at every check-in. Keep the two in sync: when one changes, update the other.
+- [x] **Omi connected** (2026-12-21). First check-in done.
 - [ ] **Test on day 1.** Wear the Omi for a few hours, then ask Duet: *"What did I commit to today according to Omi?"* Check that it can read conversations and action items.
 - [ ] **Review after week 1.** Tune the instructions based on what Duet got wrong. Duet can misjudge urgency.
 
