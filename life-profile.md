@@ -1,6 +1,6 @@
 # Isaac's life profile, for Claude Duet
 
-> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Passwords, account numbers and anything medical were left out on purpose.
+> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Updated 2026-12-23 (Omi connected, Spain trip details, planned purchases). Passwords, account numbers and anything medical were left out on purpose.
 
 ## Basics
 - **Name:** Isaac Ziegler ("Ziggy" to friends and teammates)
@@ -9,7 +9,7 @@
 - **Splits time between the two.** Home in Idaho on breaks (currently on winter break), Wisconsin during the semester. **Use whichever time zone the calendar is set to.** Isaac switches it to match where he is. When he's traveling (e.g., Spain), confirm the time zone before scheduling.
 - **Background:** Played baseball and attended Allan Hancock College in Santa Maria, CA (2024–25).
 - **Birthday:** July 24
-- **Recording-consent rules:** Idaho and Wisconsin are both one-party-consent states. Recording a conversation you're part of is legal, but use judgment in private settings. Spain has different rules on recording and sharing, so review them before the May trip.
+- **Recording-consent rules:** Idaho and Wisconsin are both one-party-consent states. Recording a conversation you're part of is legal, but use judgment in private settings. Spain treats recording and sharing more strictly: in Spain, ask the host family and teacher before recording, and mute Omi at home and in class unless they agree.
 
 ## Daily rhythm (from the calendar)
 - Very early riser. During the semester, blocks start around 6 AM CT: devotional, then business-building work before class.
@@ -31,8 +31,10 @@
 3. **Side income:** DoorDash, Amazon Flex, pitching lessons (e.g., Liam), haircuts for friends
 
 ## Upcoming
-- **Spanish language course in Salamanca, Spain** (Colegio de España). €100 deposit paid Dec 4, and the balance is due before the course starts. Flight to Madrid is booked. Passport application is in progress. **Trip: leaves Chicago (O'Hare) May 21, 2027; leaves Salamanca June 4, 2027.** Then the DPT program starts June 28.
-- **Omi pendant** ordered on eBay. Arriving soon.
+- **Spain trip: Spanish course in Salamanca** (Colegio de España). Special Intensive, A2, 2 weeks of class, **May 24 – June 4, 2027**. Host family stay with Ana Blanco (has a small dog and a cat), 13 nights, May 22 – June 4. Total €1,004: €100 deposit paid Dec 4, **€904 due by the first day of class (May 24)**. Passport received. Trip plan, checklist and transport: the "Spain trip: Salamanca" Claude doc and the Spain trip rows in the Duet Ledger.
+  - **Flights (TAP via Lisbon, booked on Booking.com):** out May 21, ORD 5:45 PM → Madrid May 22, 12:40 PM. Back June 4, Madrid 10:25 PM → ORD June 5, 4:00 PM (likely an overnight layover in Lisbon). Cabin bag only, no checked bag.
+  - **Still open:** send the school a passport copy and the signed contract, take the placement test, book the Monbus coaches (Madrid airport T4 ↔ Salamanca), check whether ETIAS is live, tell the host family the arrival time.
+  - DPT program starts June 28, three weeks after getting home.
 - Coaching call with Pastor Mark (The Remnant / RealFaith)
 
 ## People
@@ -68,6 +70,10 @@
 ## Health & habits (non-medical)
 - Following the **CUW baseball team's lifting plan**. Isaac will upload a photo of the plan later.
 - Throwing program, early bedtimes before early shifts
+
+## Tools and setup
+- **Omi pendant:** received and connected to Claude (Dec 21, 2026). First check-in done, and the Duet Ledger cursor is set.
+- **Morning brief:** already set up in Duet.
 
 ## Preferences
 - Email style: short, polite, direct ("Sounds good.", "Thank you!", quick reactions)
