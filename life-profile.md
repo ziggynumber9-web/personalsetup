@@ -74,6 +74,7 @@
 ## Tools and setup
 - **Omi pendant:** received and connected to Claude (Dec 21, 2026). First check-in done, and the Duet Ledger cursor is set.
 - **Morning brief:** already set up in Duet.
+- **Mac:** M1. Plans to get an M1 Max (32GB RAM, 1TB SSD) in the near future, plus two matching 4K monitors.
 
 ## Preferences
 - Email style: short, polite, direct ("Sounds good.", "Thank you!", quick reactions)
