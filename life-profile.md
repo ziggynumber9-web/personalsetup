@@ -1,6 +1,6 @@
 # Isaac's life profile, for Claude Duet
 
-> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Updated 2026-12-23 (Omi connected, Spain trip details, planned purchases). Passwords, account numbers and anything medical were left out on purpose. Duet reads the synced Google Doc copy, "Duet Life Profile". Keep both in sync.
+> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Updated 2026-12-23 (Omi connected, Spain trip details, planned purchases). Passwords, account numbers and anything medical were left out on purpose. **The "Duet Life Profile" Google Doc is the source of truth.** This file is a backup snapshot, refreshed at the end of each Claude Code session (see CLAUDE.md).
 
 ## Basics
 - **Name:** Isaac Ziegler ("Ziggy" to friends and teammates)
