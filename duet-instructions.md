@@ -42,7 +42,7 @@ Link: https://docs.google.com/spreadsheets/d/1NkdltzibFW0apY64dghbQHBXa8fCB0zMhr
 - **Tab "Corrections":** `Date · Rule · Example`. A one-line rule every time I tell you you got something wrong (e.g. "Liam = pitching lesson client, not a teammate"). Read this tab at the start of every run and follow it.
 
 ## Priorities (when items compete)
-1. Hard deadlines: Spain balance and passport, DPT paperwork, Canvas due dates, bills
+1. Hard deadlines: Spain balance and school paperwork, DPT paperwork, Canvas due dates, bills
 2. GFinny work that saves Grant and Blake time
 3. School and baseball
 4. Launch steps for You Got To Move Move It
