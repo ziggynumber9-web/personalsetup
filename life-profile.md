@@ -1,6 +1,6 @@
 # Isaac's life profile, for Claude Duet
 
-> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Updated 2026-12-23 (Omi connected, Spain trip details, planned purchases). Passwords, account numbers and anything medical were left out on purpose. **The "Duet Life Profile" Google Doc is the source of truth.** This file is a backup snapshot, refreshed at the end of each Claude Code session (see CLAUDE.md).
+> Drafted on 2026-12-18 from Gmail, Google Calendar and Drive, then confirmed by Isaac. Updated 2026-12-30 (investing accounts). Passwords, account numbers and anything medical were left out on purpose. **The "Duet Life Profile" Google Doc is the source of truth.** This file is a backup snapshot, refreshed at the end of each Claude Code session (see CLAUDE.md).
 
 ## Basics
 - **Name:** Isaac Ziegler ("Ziggy" to friends and teammates)
@@ -62,7 +62,8 @@
 
 ## Personal admin to track
 - Credit card: Discover is moving to Capital One. Scheduled payments are set.
-- Northwestern Mutual monthly contribution (started 12/1/2026)
+- Northwestern Mutual monthly contribution (started 12/1/2026): $400 per month into a Roth IRA. This is the core long-term investing.
+- Public investing account: a fun, high-risk account with a 5–10 year horizon, adding $50 per month. On Dec 30, 2026 Isaac gave Claude full freedom to invest in this account without asking first. This covers the Public account only; every other spending decision still needs Isaac's OK.
 - Annual fee reminder (PF, Oct 1)
 - Unsubscribes from marketing email often. Duet can help keep the inbox clean.
 - Gym: cancelled Anytime Fitness and Real Fit. Lifts with the CUW baseball team.
